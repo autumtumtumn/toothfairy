@@ -1,0 +1,140 @@
+
+body {
+font-family: Arial, sans-serif;
+text-align: center;
+background: linear-gradient(to bottom,
+
+#a3b18a, #dad7cd); color: #344e41;
+margin: 0;
+padding: 40px;
+}
+h1 {
+font-size: 3rem;
+margin-bottom: 10px;
+}
+.subtitle {
+font-size: 1.1rem;
+max-width: 700px;
+margin: 0 auto;
+}
+.playground {
+min-height: 250px;
+border: 2px dashed #588157;
+border-radius: 12px;
+background: rgba(255, 255, 255, 0.4);
+display: flex;
+justify-content: center;
+align-items: center;
+margin: 30px auto;
+max-width: 900px;
+}
+
+/* ========================= */
+/* KEYFRAMES PRACTICE */
+/* ========================= */
+@keyframes colorChange {
+0% { background-color: red; }
+50% { background-color: yellow; }
+100% { background-color: red; }
+}
+.box {
+
+width: 100px;
+height: 100px;
+background-color: red;
+animation:
+colorChange 2s
+infinite; }
+
+/*
+============
+============
+= */ /* EASE
+ANIMATION */
+/*
+============
+
+============
+= */ /*
+/* Define the animation */
+@keyframes slideIn {
+0% {
+transform: translateX(0vw); /* Start off-screen to the right */
+opacity: 0;
+}
+100% {
+transform: translateX(100vw); /* End at its original position */
+opacity: 1;
+}
+}
+.tinker_bell {
+height: 100px;
+width: 100px;
+position: absolute; /* Allows precise control over movement */
+width: 100px; /* Example width */
+height: auto;
+
+animation-name: slideIn; /* Name of the @keyframes rule */
+animation-duration: 5s; /* Duration of the animation */
+animation-iteration-count: infinite; /* Makes the
+animation repeat forever */ animation-timing-function:
+ease-in; /* Controls speed curve */ */
+
+/*
+============
+============
+= */ /* SPIN
+ANIMATION */
+/*
+============
+
+============
+= */ /*
+<div className="sensei">
+  <img src="sensei.png" alt="club penguin gray sensei penguin" />
+</div>*/
+/* spinning animation */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spin {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 30vh;
+  animation: spin 1s linear infinite;
+}
+/*
+============
+============
+= */ /*
+<div className="sensei">
+  <img src="sensei.png" alt="club penguin gray sensei penguin" />
+</div> */
+/*
+============
+============
+= */ /*
+/* bouncing animation (floating)  */
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(50);
+  }
+  50% {
+    transform: translateY(200px);
+  }
+}
+
+.hover {
+  animation: bounce 1s linear infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+} */
